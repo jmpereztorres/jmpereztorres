@@ -93,3 +93,8 @@ These projects are at different stages of development and exploration.
 ## Currently exploring
 
 Agentic engineering, context management, reusable software platforms, engineering intelligence and infrastructure as code.
+
+## Academic engagement
+
+- **2026 · Universitat Politècnica de València (ETSINF):** Honorary sponsor and invited speaker at the master's graduation ceremony.
+- **2025 · Universitat Politècnica de València (ETSINF):** Alumni panelist at the tenth anniversary of the MSc in Computer Engineering ([event recording](https://media.upv.es/player/?id=7cad2c90-416d-11f0-bfef-73391bc6aa45)).
