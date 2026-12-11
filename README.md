@@ -3,6 +3,8 @@
 <h1 align="center">José Manuel Pérez Torres</h1>
 <p align="center"><strong>Cloud &amp; Software Architect</strong><br>Distributed Systems · Data Engineering · Agentic AI</p>
 
+<p align="center"><a href="https://www.linkedin.com/in/pereztorresjm/">LinkedIn</a></p>
+
 ## About me
 
 I'm a hands-on cloud and software architect with over 12 years of professional experience designing, building and operating software systems. My career has taken me from software engineering and technical leadership in Spain to cloud platforms and autonomous robotics in Japan.
