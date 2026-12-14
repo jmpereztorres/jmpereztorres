@@ -1,7 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="112" alt="Shard"></p>
-
-<h1 align="center">José Manuel Pérez Torres</h1>
-<p align="center"><strong>Cloud &amp; Software Architect</strong><br>Distributed Systems · Data Engineering · Agentic AI</p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg"><img src="assets/banner-light.svg" width="100%" alt="José Manuel Pérez Torres — Cloud &amp; Software Architect · Distributed Systems · Data Engineering · Agentic AI"></picture></p>
 
 <p align="center"><a href="https://www.linkedin.com/in/pereztorresjm/">LinkedIn</a></p>
 
