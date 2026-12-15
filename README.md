@@ -1,4 +1,4 @@
-<div align="center"><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/shard/v1.1/banner-mobile-dark.svg"/><source media="(max-width: 767px)" srcset="assets/shard/v1.1/banner-mobile-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/banner-dark.svg"/><img alt="José Manuel Pérez Torres — Cloud &amp; Software Architect · Distributed Systems · Data Engineering · Agentic AI" src="assets/shard/v1.1/banner-light.svg" width="720"/></picture><p><a href="https://www.linkedin.com/in/pereztorresjm/">LinkedIn</a></p></div>
+<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/banner-dark.svg"/><img alt="José Manuel Pérez Torres — Cloud &amp; Software Architect · Distributed Systems · Data Engineering · Agentic AI" src="assets/shard/v1.1/banner-light.svg" width="720"/></picture><p><a href="https://www.linkedin.com/in/pereztorresjm/">LinkedIn</a></p></div>
 
 <h2>About me</h2>
 
@@ -18,7 +18,7 @@
 
 <p>An evolving collection of projects exploring reusable engineering foundations, intelligent automation and software architecture.</p>
 
-<picture><source media="(max-width: 767px)" srcset="assets/shard/v1.1/gallery-mobile-dark.svg"/><img alt="Gallery: Nomai Archive, Monolith, Pictos, Infusion, Disposition and Reliquary." src="assets/shard/v1.1/gallery-dark.svg" width="720"/></picture>
+<picture><img alt="Gallery: Nomai Archive, Monolith, Pictos, Infusion, Disposition and Reliquary." src="assets/shard/v1.1/gallery-dark.svg" width="720"/></picture>
 
 <ul><li><strong>Nomai Archive</strong> — Persistent knowledge and context engineering.</li><li><strong>Monolith</strong> — Continuous software quality and validation intelligence.</li><li><strong>Pictos</strong> — Modular foundations for executable tools and CLI applications.</li><li><strong>Infusion</strong> — Composable backend architecture.</li><li><strong>Disposition</strong> — Composable frontend architecture.</li><li><strong>Reliquary</strong> — Reusable engineering infrastructure and automation.</li><li><strong>FACTORY</strong> — Agent orchestration and governance.</li><li><strong>Observatory</strong> — Agent observability and operational analytics.</li></ul>
 
