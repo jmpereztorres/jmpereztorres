@@ -24,33 +24,31 @@
 
 <p>These projects are at different stages of development and exploration.</p>
 
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/separator-dark.svg"/><img alt="" src="assets/shard/v1.1/separator-light.svg" width="240"/></picture></div>
-
 <h2>Technical expertise</h2>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cloud-dark.svg"/><img alt="" src="assets/shard/v1.1/cloud-light.svg" width="40" align="middle"/></picture> <strong>Cloud &amp; Platform Engineering</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cloud-dark.svg"/><img alt="" src="assets/shard/v1.1/cloud-light.svg" width="56" align="left"/></picture></span><strong>Cloud &amp; Platform Engineering</strong><br/>Cloud-native architecture, infrastructure, serverless computing and platform engineering.</p>
 
-<p>Cloud-native architecture, infrastructure, serverless computing and platform engineering.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/software-dark.svg"/><img alt="" src="assets/shard/v1.1/software-light.svg" width="40" align="middle"/></picture> <strong>Software &amp; Distributed Systems</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/software-dark.svg"/><img alt="" src="assets/shard/v1.1/software-light.svg" width="56" align="left"/></picture></span><strong>Software &amp; Distributed Systems</strong><br/>Modular architecture, event-driven systems, reusable foundations and metadata-driven applications.</p>
 
-<p>Modular architecture, event-driven systems, reusable foundations and metadata-driven applications.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/robotics-dark.svg"/><img alt="" src="assets/shard/v1.1/robotics-light.svg" width="40" align="middle"/></picture> <strong>Robotics &amp; IoT Integration</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/robotics-dark.svg"/><img alt="" src="assets/shard/v1.1/robotics-light.svg" width="56" align="left"/></picture></span><strong>Robotics &amp; IoT Integration</strong><br/>Cloud-to-device connectivity, telemetry, digital twins and remote provisioning.</p>
 
-<p>Cloud-to-device connectivity, telemetry, digital twins and remote provisioning.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/data-dark.svg"/><img alt="" src="assets/shard/v1.1/data-light.svg" width="40" align="middle"/></picture> <strong>Data Engineering &amp; Analytics</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/data-dark.svg"/><img alt="" src="assets/shard/v1.1/data-light.svg" width="56" align="left"/></picture></span><strong>Data Engineering &amp; Analytics</strong><br/>Declarative pipelines, ETL, common data models and analytical platforms.</p>
 
-<p>Declarative pipelines, ETL, common data models and analytical platforms.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/governance-dark.svg"/><img alt="" src="assets/shard/v1.1/governance-light.svg" width="40" align="middle"/></picture> <strong>Engineering Practices &amp; Governance</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/governance-dark.svg"/><img alt="" src="assets/shard/v1.1/governance-light.svg" width="56" align="left"/></picture></span><strong>Engineering Practices &amp; Governance</strong><br/>Security, observability, CI/CD, automated validation and engineering standards.</p>
 
-<p>Security, observability, CI/CD, automated validation and engineering standards.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/agentic-ai-dark.svg"/><img alt="" src="assets/shard/v1.1/agentic-ai-light.svg" width="40" align="middle"/></picture> <strong>Agentic AI Engineering</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/agentic-ai-dark.svg"/><img alt="" src="assets/shard/v1.1/agentic-ai-light.svg" width="56" align="left"/></picture></span><strong>Agentic AI Engineering</strong><br/>Active exploration of agent orchestration, context engineering, harness engineering and evaluation.</p>
 
-<p>Active exploration of agent orchestration, context engineering, harness engineering and evaluation.</p>
+<br clear="all"/>
 
 <details><summary>Technologies and tools</summary><ul><li>Cloud &amp; Infrastructure: Google Cloud, Kubernetes, Docker, Linux.</li><li>Languages: TypeScript, Java, JavaScript, SQL.</li><li>Scripting: Python, Bash.</li><li>Application Development: NestJS, Angular, Node.js, Spring Boot, Hibernate, JPA.</li><li>Messaging &amp; Connectivity: Pub/Sub, MQTT, WebSockets, REST.</li><li>Data &amp; Analytics: PostgreSQL, MySQL, SQL Server, BigQuery, Firestore, DuckDB, MotherDuck.</li><li>Engineering Tooling: GitLab CI/CD, GitHub Actions, SonarQube, OpenTelemetry.</li><li>Agentic Systems: MCP, Claude, Codex.</li></ul></details>
 
@@ -58,31 +56,29 @@
 
 <h2>Professional journey</h2>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cyberdyne-dark.svg"/><img alt="" src="assets/shard/v1.1/cyberdyne-light.svg" width="32" align="middle"/></picture> <strong>CYBERDYNE · 2019 — Present</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cyberdyne-dark.svg"/><img alt="" src="assets/shard/v1.1/cyberdyne-light.svg" width="48" align="left"/></picture></span><strong>CYBERDYNE · 2019 — Present</strong><br/>Responsible for cloud architecture, development and operations supporting the CL02 autonomous robotic platform. My responsibilities span cloud infrastructure and resource management, cloud-to-robot communication, distributed backend services, remote provisioning, observability, telemetry, cloud security and deployment automation.</p>
 
-<p>Responsible for cloud architecture, development and operations supporting the CL02 autonomous robotic platform. My responsibilities span cloud infrastructure and resource management, cloud-to-robot communication, distributed backend services, remote provisioning, observability, telemetry, cloud security and deployment automation.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-dark.svg"/><img alt="" src="assets/shard/v1.1/gmv-light.svg" width="32" align="middle"/></picture> <strong>GMV · 2016 — 2019</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-dark.svg"/><img alt="" src="assets/shard/v1.1/gmv-light.svg" width="48" align="left"/></picture></span><strong>GMV · 2016 — 2019</strong><br/>Software engineering, technical leadership and data-intensive platforms.</p>
 
-<p>Software engineering, technical leadership and data-intensive platforms.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-dark.svg"/><img alt="" src="assets/shard/v1.1/caeteris-light.svg" width="32" align="middle"/></picture> <strong>Caeteris · 2015 — 2016</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-dark.svg"/><img alt="" src="assets/shard/v1.1/caeteris-light.svg" width="48" align="left"/></picture></span><strong>Caeteris · 2015 — 2016</strong><br/>Full-stack product development in a startup environment.</p>
 
-<p>Full-stack product development in a startup environment.</p>
+<br clear="all"/>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-dark.svg"/><img alt="" src="assets/shard/v1.1/azigrene-light.svg" width="32" align="middle"/></picture> <strong>Azigrene · 2014 — 2015</strong></p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-dark.svg"/><img alt="" src="assets/shard/v1.1/azigrene-light.svg" width="48" align="left"/></picture></span><strong>Azigrene · 2014 — 2015</strong><br/>Software development, data integration and business intelligence.</p>
 
-<p>Software development, data integration and business intelligence.</p>
-
-<div align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/separator-dark.svg"/><img alt="" src="assets/shard/v1.1/separator-light.svg" width="240"/></picture></div>
+<br clear="all"/>
 
 <h2>Certifications &amp; education</h2>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="32" align="middle"/></picture> <strong>Certifications</strong></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="middle"/></picture> <strong>Certifications</strong></p>
 
 <ul><li>Google Cloud — Professional Cloud Architect</li><li>Google Cloud — Professional Data Engineer</li><li>Google Cloud — Generative AI Leader</li><li>Oracle — Java SE 8 Programmer Professional</li><li>Oracle — Java SE 8 Programmer Associate</li></ul>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="32" align="middle"/></picture> <strong>Education</strong></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="middle"/></picture> <strong>Education</strong></p>
 
 <p><strong>Universitat Politècnica de València</strong></p>
 
@@ -92,8 +88,6 @@
 
 <ul><li>International Exchange</li></ul>
 
-<h2>Academic engagement</h2>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="middle"/></picture> <strong>Academic engagement</strong></p>
 
-<p class="item"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="32" align="middle"/></picture> <strong>Academic engagement</strong></p>
-
-<ul><li><strong>2026 · Universitat Politècnica de València (ETSINF):</strong> Honorary sponsor and invited speaker at the master’s graduation ceremony.</li><li><strong>2025 · Universitat Politècnica de València (ETSINF):</strong> Alumni panelist at the tenth anniversary of the MSc in Computer Engineering (<a href="https://media.upv.es/player/?id=7cad2c90-416d-11f0-bfef-73391bc6aa45">event recording</a>).</li></ul>
+<ul><li><strong>2026 · Universitat Politècnica de València (ETSINF):</strong> Honorary sponsor and invited speaker at the master’s graduation ceremony (<a href="https://www.youtube.com/watch?v=SpZvQN1oZyc&amp;t=1430s">event recording</a>).</li><li><strong>2025 · Universitat Politècnica de València (ETSINF):</strong> Alumni panelist at the tenth anniversary of the MSc in Computer Engineering (<a href="https://media.upv.es/player/?id=7cad2c90-416d-11f0-bfef-73391bc6aa45">event recording</a>).</li></ul>
