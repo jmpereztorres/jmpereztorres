@@ -22,6 +22,8 @@
 
 <details><summary>Explore the six projects</summary><ul><li><strong>Nomai Archive</strong> — Persistent knowledge and context engineering.</li><li><strong>Monolith</strong> — Continuous software quality and validation intelligence.</li><li><strong>Pictos</strong> — Modular foundations for executable tools and CLI applications.</li><li><strong>Infusion</strong> — Composable backend architecture.</li><li><strong>Disposition</strong> — Composable frontend architecture.</li><li><strong>Reliquary</strong> — Reusable engineering infrastructure and automation.</li></ul></details>
 
+<p><em>Research &amp; engineering initiatives</em></p>
+
 <p><strong>FACTORY</strong> — Agent orchestration and governance.<br/><strong>Observatory</strong> — Agent observability and operational analytics.</p>
 
 <p>These projects are at different stages of development and exploration.</p>
@@ -58,40 +60,45 @@
 
 <h2>Professional journey</h2>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cyberdyne-dark.svg"/><img alt="" src="assets/shard/v1.1/cyberdyne-light.svg" width="48" align="left"/></picture></span><strong>CYBERDYNE</strong><br/><em>2019 — Present</em><br/>Responsible for cloud architecture, development and operations supporting the CL02 autonomous robotic platform. My responsibilities span cloud infrastructure and resource management, cloud-to-robot communication, distributed backend services, remote provisioning, observability, telemetry, cloud security and deployment automation.</p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cyberdyne-dark.svg"/><img alt="" src="assets/shard/v1.1/cyberdyne-light.svg" width="48" align="left"/></picture></span><strong>CYBERDYNE</strong> <em>· 2019 — Present</em><br/>Responsible for cloud architecture, development and operations supporting the CL02 autonomous robotic platform. My responsibilities span cloud infrastructure and resource management, cloud-to-robot communication, distributed backend services, remote provisioning, observability, telemetry, cloud security and deployment automation.</p>
 
 <br clear="all"/>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-dark.svg"/><img alt="" src="assets/shard/v1.1/gmv-light.svg" width="48" align="left"/></picture></span><strong>GMV</strong><br/><em>2016 — 2019</em><br/>Software engineering, technical leadership and data-intensive platforms.</p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-dark.svg"/><img alt="" src="assets/shard/v1.1/gmv-light.svg" width="48" align="left"/></picture></span><strong>GMV</strong> <em>· 2016 — 2019</em><br/>Software engineering, technical leadership and data-intensive platforms.</p>
 
 <br clear="all"/>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-dark.svg"/><img alt="" src="assets/shard/v1.1/caeteris-light.svg" width="48" align="left"/></picture></span><strong>Caeteris</strong><br/><em>2015 — 2016</em><br/>Full-stack product development in a startup environment.</p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-dark.svg"/><img alt="" src="assets/shard/v1.1/caeteris-light.svg" width="48" align="left"/></picture></span><strong>Caeteris</strong> <em>· 2015 — 2016</em><br/>Full-stack product development in a startup environment.</p>
 
 <br clear="all"/>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-dark.svg"/><img alt="" src="assets/shard/v1.1/azigrene-light.svg" width="48" align="left"/></picture></span><strong>Azigrene</strong><br/><em>2014 — 2015</em><br/>Software development, data integration and business intelligence.</p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-dark.svg"/><img alt="" src="assets/shard/v1.1/azigrene-light.svg" width="48" align="left"/></picture></span><strong>Azigrene</strong> <em>· 2014 — 2015</em><br/>Software development, data integration and business intelligence.</p>
 
 <br clear="all"/>
 
 <h2>Certifications, education &amp; engagement</h2>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="left"/></picture><strong>Certifications</strong><br/><em>Accredited knowledge</em></p>
-<br clear="all"/>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="left"/></picture><strong>Certifications</strong><br/><em>Accredited knowledge</em><br clear="all"/></p>
 
-<p><strong>Google Cloud</strong><br/>Professional Cloud Architect<br/>Professional Data Engineer<br/>Generative AI Leader</p>
+<p>Google Cloud</p>
+<ul><li>Professional Cloud Architect</li><li>Professional Data Engineer</li><li>Generative AI Leader</li></ul>
 
-<p><strong>Oracle</strong><br/>Java SE 8 Programmer Professional<br/>Java SE 8 Programmer Associate</p>
+<p>Oracle</p>
+<ul><li>Java SE 8 Programmer Professional</li><li>Java SE 8 Programmer Associate</li></ul>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="left"/></picture><strong>Education</strong><br/><em>Academic foundations</em></p>
-<br clear="all"/>
+<br/>
 
-<p><strong>Universitat Politècnica de València</strong><br/>MSc in Computer Engineering<br/>BSc in Computer Engineering</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="left"/></picture><strong>Education</strong><br/><em>Academic foundations</em><br clear="all"/></p>
 
-<p><strong>Universität Konstanz</strong><br/>International Exchange</p>
+<p>Universitat Politècnica de València</p>
+<ul><li>MSc in Computer Engineering</li><li>BSc in Computer Engineering</li></ul>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="left"/></picture><strong>Academic engagement</strong><br/><em>Knowledge shared</em></p>
-<br clear="all"/>
+<p>Universität Konstanz</p>
+<ul><li>International Exchange</li></ul>
+
+<br/>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="left"/></picture><strong>Academic engagement</strong><br/><em>Knowledge shared</em><br clear="all"/></p>
 
 <p><strong>2026 · Universitat Politècnica de València (ETSINF)</strong><br/>Honorary sponsor and invited speaker at the master’s graduation ceremony (<a href="https://www.youtube.com/watch?v=SpZvQN1oZyc&amp;t=1430s">event recording</a>).</p>
 
