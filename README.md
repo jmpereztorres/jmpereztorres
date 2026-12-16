@@ -78,7 +78,7 @@
 
 <h2>Certifications, education &amp; engagement</h2>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="left"/></picture><strong>Certifications</strong><br/><sub><em>Accredited knowledge</em></sub><br clear="all"/></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="left"/></picture><strong>Certifications</strong><br/><em>Accredited knowledge</em><br clear="all"/></p>
 
 <p>Google Cloud</p>
 <ul><li>Professional Cloud Architect</li><li>Professional Data Engineer</li><li>Generative AI Leader</li></ul>
@@ -88,7 +88,7 @@
 
 <br/>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="left"/></picture><strong>Education</strong><br/><sub><em>Academic foundations</em></sub><br clear="all"/></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="left"/></picture><strong>Education</strong><br/><em>Academic foundations</em><br clear="all"/></p>
 
 <p>Universitat Politècnica de València</p>
 <ul><li>MSc in Computer Engineering</li><li>BSc in Computer Engineering</li></ul>
@@ -98,7 +98,7 @@
 
 <br/>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="left"/></picture><strong>Academic engagement</strong><br/><sub><em>Knowledge shared</em></sub><br clear="all"/></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="left"/></picture><strong>Academic engagement</strong><br/><em>Knowledge shared</em><br clear="all"/></p>
 
 <p><em>2026</em><br/>Universitat Politècnica de València (ETSINF)<br/>Honorary sponsor and invited speaker at the master’s graduation ceremony (<a href="https://www.youtube.com/watch?v=SpZvQN1oZyc&amp;t=1430s">event recording</a>).</p>
 
