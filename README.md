@@ -60,7 +60,7 @@
 
 <h2>Professional journey</h2>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cyberdyne-dark.svg"/><img alt="" src="assets/shard/v1.1/cyberdyne-light.svg" width="48" align="left"/></picture></span><strong>CYBERDYNE</strong> <em>· 2019 — Present</em><br/>Responsible for cloud architecture, development and operations supporting the CL02 autonomous robotic platform. My responsibilities span cloud infrastructure and resource management, cloud-to-robot communication, distributed backend services, remote provisioning, observability, telemetry, cloud security and deployment automation.</p>
+<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/cyberdyne-extended-dark.svg"/><img alt="" src="assets/shard/v1.1/cyberdyne-extended-light.svg" width="56" align="left"/></picture></span><strong>CYBERDYNE</strong><br/><em>2019 — Present</em><br/>Responsible for cloud architecture, development and operations supporting the CL02 autonomous robotic platform. My responsibilities span cloud infrastructure and resource management, cloud-to-robot communication, distributed backend services, remote provisioning, observability, telemetry, cloud security and deployment automation.</p>
 
 <br clear="all"/>
 
