@@ -64,15 +64,15 @@
 
 <br clear="all"/>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-dark.svg"/><img alt="" src="assets/shard/v1.1/gmv-light.svg" width="48" align="left"/></picture></span><strong>GMV</strong> <em>· 2016 — 2019</em><br/>Software engineering, technical leadership and data-intensive platforms.</p>
+<p><span><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-dark.svg"/><source media="(max-width: 767px)" srcset="assets/shard/v1.1/gmv-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/gmv-extended-dark.svg"/><img alt="" src="assets/shard/v1.1/gmv-extended-light.svg" width="56" align="left"/></picture></span><strong>GMV</strong><br/><em>2016 — 2019</em><br/>Software engineering, technical leadership and data-intensive platforms.</p>
 
 <br clear="all"/>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-dark.svg"/><img alt="" src="assets/shard/v1.1/caeteris-light.svg" width="48" align="left"/></picture></span><strong>Caeteris</strong> <em>· 2015 — 2016</em><br/>Full-stack product development in a startup environment.</p>
+<p><span><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-dark.svg"/><source media="(max-width: 767px)" srcset="assets/shard/v1.1/caeteris-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/caeteris-extended-dark.svg"/><img alt="" src="assets/shard/v1.1/caeteris-extended-light.svg" width="56" align="left"/></picture></span><strong>Caeteris</strong><br/><em>2015 — 2016</em><br/>Full-stack product development in a startup environment.</p>
 
 <br clear="all"/>
 
-<p><span><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-dark.svg"/><img alt="" src="assets/shard/v1.1/azigrene-light.svg" width="48" align="left"/></picture></span><strong>Azigrene</strong> <em>· 2014 — 2015</em><br/>Software development, data integration and business intelligence.</p>
+<p><span><picture><source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-dark.svg"/><source media="(max-width: 767px)" srcset="assets/shard/v1.1/azigrene-light.svg"/><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/azigrene-extended-dark.svg"/><img alt="" src="assets/shard/v1.1/azigrene-extended-light.svg" width="56" align="left"/></picture></span><strong>Azigrene</strong><br/><em>2014 — 2015</em><br/>Software development, data integration and business intelligence.</p>
 
 <br clear="all"/>
 
