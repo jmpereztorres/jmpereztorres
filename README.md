@@ -74,11 +74,13 @@
 
 <h2>Certifications &amp; education</h2>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="middle"/></picture> <strong>Certifications</strong></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/witness-dark.svg"/><img alt="" src="assets/shard/v1.1/witness-light.svg" width="48" align="left"/></picture><strong>Certifications</strong><br/><em>Accredited knowledge</em></p>
+<br clear="all"/>
 
 <ul><li>Google Cloud — Professional Cloud Architect</li><li>Google Cloud — Professional Data Engineer</li><li>Google Cloud — Generative AI Leader</li><li>Oracle — Java SE 8 Programmer Professional</li><li>Oracle — Java SE 8 Programmer Associate</li></ul>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="middle"/></picture> <strong>Education</strong></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/strata-dark.svg"/><img alt="" src="assets/shard/v1.1/strata-light.svg" width="48" align="left"/></picture><strong>Education</strong><br/><em>Academic foundations</em></p>
+<br clear="all"/>
 
 <p><strong>Universitat Politècnica de València</strong></p>
 
@@ -88,6 +90,7 @@
 
 <ul><li>International Exchange</li></ul>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="middle"/></picture> <strong>Academic engagement</strong></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/shard/v1.1/resonance-dark.svg"/><img alt="" src="assets/shard/v1.1/resonance-light.svg" width="48" align="left"/></picture><strong>Academic engagement</strong><br/><em>Knowledge shared</em></p>
+<br clear="all"/>
 
 <ul><li><strong>2026 · Universitat Politècnica de València (ETSINF):</strong> Honorary sponsor and invited speaker at the master’s graduation ceremony (<a href="https://www.youtube.com/watch?v=SpZvQN1oZyc&amp;t=1430s">event recording</a>).</li><li><strong>2025 · Universitat Politècnica de València (ETSINF):</strong> Alumni panelist at the tenth anniversary of the MSc in Computer Engineering (<a href="https://media.upv.es/player/?id=7cad2c90-416d-11f0-bfef-73391bc6aa45">event recording</a>).</li></ul>
