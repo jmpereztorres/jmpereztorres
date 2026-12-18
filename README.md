@@ -18,9 +18,9 @@
 
 <p>An evolving collection of projects exploring reusable engineering foundations, intelligent automation and software architecture.</p>
 
-<div align="center"><picture><source media="(max-width: 767px)" srcset="assets/shard/v1.1/gallery-mobile-dark.svg"/><img alt="Gallery: Nomai Archive — knowledge engineering; Monolith — quality intelligence; Pictos — executable tools; Infusion — backend composition; Disposition — interface architecture; Reliquary — engineering toolkit." src="assets/shard/v1.1/gallery-dark.svg" width="720"/></picture></div>
+<div align="center"><picture><source media="(max-width: 767px)" srcset="assets/shard/v1.1/gallery-mobile-dark.svg"/><img alt="Gallery: Nomai Archive — knowledge engineering; Monolith — quality intelligence; Pictos — executable tools; Infusion — backend composition; Disposition — interface architecture; Trunic — engineering toolkit." src="assets/shard/v1.1/gallery-dark.svg" width="720"/></picture></div>
 
-<details><summary>Explore the six projects</summary><ul><li><strong>Nomai Archive</strong> — Persistent knowledge and context engineering.</li><li><strong>Monolith</strong> — Continuous software quality and validation intelligence.</li><li><strong>Pictos</strong> — Modular foundations for executable tools and CLI applications.</li><li><strong>Infusion</strong> — Composable backend architecture.</li><li><strong>Disposition</strong> — Composable frontend architecture.</li><li><strong>Reliquary</strong> — Reusable engineering infrastructure and automation.</li></ul></details>
+<details><summary>Explore the six projects</summary><ul><li><strong>Nomai Archive</strong> — Persistent knowledge and context engineering.</li><li><strong>Monolith</strong> — Continuous software quality and validation intelligence.</li><li><strong>Pictos</strong> — Modular foundations for executable tools and CLI applications.</li><li><strong>Infusion</strong> — Composable backend architecture.</li><li><strong>Disposition</strong> — Composable frontend architecture.</li><li><strong>Trunic</strong> — Reusable engineering infrastructure and automation.</li></ul></details>
 
 <p><em>Research &amp; engineering initiatives</em></p>
 
